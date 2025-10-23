@@ -1,0 +1,8 @@
+/* Hide default cursor when custom cursor is active */
+.cursor-custom-active {
+  cursor: none !important;
+}
+
+.cursor-custom-active * {
+  cursor: none !important;
+}
